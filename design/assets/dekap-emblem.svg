@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect width="1024" height="1024" fill="#FAF5EC"/>
+  <!-- Soft warm halo -->
+  <circle cx="512" cy="512" r="285" fill="#F2E6D6" opacity="0.72"/>
+  <!-- Left embracing sage leaf -->
+  <path d="M512 690 C362 676 286 566 308 424 C320 348 378 308 446 334 C410 426 424 556 512 632 Z" fill="#4E7861"/>
+  <!-- Right embracing lighter sage leaf -->
+  <path d="M512 690 C662 676 738 566 716 424 C704 348 646 308 578 334 C614 426 600 556 512 632 Z" fill="#7BA089"/>
+  <!-- Warm terracotta-honey seed/heart nestled in the embrace -->
+  <circle cx="512" cy="492" r="84" fill="#D97757"/>
+  <circle cx="490" cy="468" r="26" fill="#F2C14E" opacity="0.85"/>
+</svg>

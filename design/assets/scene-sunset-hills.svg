@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 680" width="540" height="680">
+  <defs>
+    <linearGradient id="skySunset" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#F9D6A5"/>
+      <stop offset="55%" stop-color="#F3B584"/>
+      <stop offset="100%" stop-color="#E68D6B"/>
+    </linearGradient>
+  </defs>
+  <rect width="540" height="680" fill="url(#skySunset)"/>
+  <circle cx="380" cy="148" r="78" fill="#FFF6DF" opacity="0.92"/>
+  <ellipse cx="118" cy="152" rx="76" ry="28" fill="#FFF8EC" opacity="0.82"/>
+  <ellipse cx="442" cy="248" rx="58" ry="22" fill="#FFF8EC" opacity="0.68"/>
+  <ellipse cx="160" cy="560" rx="280" ry="175" fill="#7BA089"/>
+  <ellipse cx="380" cy="605" rx="310" ry="190" fill="#4E7861"/>
+  <circle cx="250" cy="482" r="28" fill="#F2C14E"/>
+  <circle cx="242" cy="474" r="7" fill="#FFF6DF" opacity="0.7"/>
+</svg>

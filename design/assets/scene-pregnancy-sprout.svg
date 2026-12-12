@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 680" width="540" height="680">
+  <defs>
+    <linearGradient id="skyBump" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#F2E8F8"/>
+      <stop offset="60%" stop-color="#E7D8F2"/>
+      <stop offset="100%" stop-color="#D7C3E8"/>
+    </linearGradient>
+  </defs>
+  <rect width="540" height="680" fill="url(#skyBump)"/>
+  <circle cx="270" cy="300" r="142" fill="#FFFDF8" opacity="0.55"/>
+  <circle cx="270" cy="300" r="96" fill="#FFFDF8" opacity="0.88"/>
+  <path d="M270 362 V264" stroke="#4E7861" stroke-width="10" stroke-linecap="round"/>
+  <path d="M270 282 C270 236 312 214 352 214 C352 256 318 286 270 282 Z" fill="#6B9080"/>
+  <path d="M270 314 C270 278 232 258 196 258 C196 294 226 318 270 314 Z" fill="#E9B959"/>
+</svg>
